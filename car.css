@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: grey;
+    padding: 0px 50px;
+}
+select{
+    background-color: grey;
+}
+.get{
+    background-color: black;
+    color: white;
+    height: 30px;
+}
+.b{
+    height: 30px;
+    width: 70px;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 50px;
+}
+header{
+    margin-bottom: 10px;
+}
+.go{
+    border: 50px solid black;
+}
+.let{
+    margin-bottom: 40px;
+}
+#id{
+    font-size: 30px;
+    line-height: 40px;
+    width: 250px;
+}
+.vid{
+    padding-top: 10px;
+    width: 330px;
+    line-height: 25px;
+}
+.but{
+    padding-top: 25px;
+}
+.Watch{
+    height: 30px;
+    width: 100px;
+    border-radius: 3px;
+    border: none;
+}
+.Try{
+    background-color: brown;
+    color: white;
+    border: none;
+    height: 30px;
+    width: 100px;
+    border-radius: 3px;
+}
+.view{
+    border-top: 30px solid white;
+}
+.div{
+    border-bottom: 15px solid grey;
+}
+.x{
+    text-align: right;
+    margin-top: -45px;
+    color: white;
+    margin-right: -25px;
+}
+.line{
+    border: 2px solid white;
+    display: flex;
+    flex-direction: row;
+    margin-top: -20px;
+    width: 300px;
+    margin-left: 50px;
+}
